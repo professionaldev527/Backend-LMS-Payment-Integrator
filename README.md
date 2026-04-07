@@ -40,8 +40,8 @@ A robust, production-ready Express.js REST API for an e-learning platform (simil
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/professionaldev527/Backend-LMS-Payment-Integrator
+   cd /Backend-LMS-Payment-Integrator
    ```
 
 2. **Install dependencies:**
